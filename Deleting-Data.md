@@ -9,6 +9,7 @@
    
    b. Under that tab, click the 3 dots in the right corner for more options.
 [[https://github.com/rubyforgood/habitatebsv/blob/master/docs/images/gf-more-options.png|alt=more options]]
+
    c. Click `Delete All Responses`
 [[https://github.com/rubyforgood/habitatebsv/blob/master/docs/images/gf-delete-responses.png|alt=delete all responses]]
 

@@ -19,4 +19,4 @@
    b. Highlight all the rows with data
 
    c. Right click and select `Delete Rows` 
-    - It is important not to select `Clear Rows`. If you do, please see the troubleshooting docs to reestablish the link between Google Forms and Sheets
+    - It is important **not** to select `Clear Rows`. If you do, please see the troubleshooting docs to reestablish the link between Google Forms and Sheets

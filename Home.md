@@ -29,7 +29,7 @@ To see screenshots of the project, see [this powerpoint (to be linked)]()
 ## How to use for EB/SV
 How to use our setup for East Bay / Silicon Valley.
 
-* [[Adding a New Site]]
+* [[Adding a New Work Site]]
 * [[Updating a Site Code]]
 * [[Exporting Data]]
 * [[Troubleshooting Google Forms and Spreadsheets]]

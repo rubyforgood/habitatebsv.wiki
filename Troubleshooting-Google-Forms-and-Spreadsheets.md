@@ -4,6 +4,12 @@ The 'healthy state' is for the form to be _linked_ to a particular spreadsheet t
 * The form has been _explicitly_ unlinked in the Google Forms interface (described below).
 * The form has been _explicitly_ unlinked in the Google Sheets interface (described below).
 
+---
+
+_**Note**: If you find that you're Google Form Submissions are not in your linked Google Sheet, you may be unlinked. It would be best to unlink and link the form and sheet again._
+
+---
+
 ### Link
 There are two different ways to link a Google Form to a Google Spreadsheet in Google Forms. Both are described (in part) at [Google's support page](https://support.google.com/docs/answer/2917686?hl=en).
 * Linking to an existing spreadsheet

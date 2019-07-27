@@ -10,6 +10,11 @@
 6. Wait a minute or two and the link to your Pages site should be listed right above the `Source` option 🎉🎉🎉
     1. It's possible that the build could fail for a number of different reasons. The most common being invalid content being used. Any issues with the build will also appear right above the `Source` option. For more information about debugging failed Pages builds, check out [Troubleshooting GitHub Pages Builds](https://help.github.com/en/articles/troubleshooting-github-pages-builds).
 7. (Optional but suggested): Select the checkbox `Enforce HTTPS` at the bottom of the `Github Pages` section.
+    1. This works out of the box without a custom domain. With a custom domain, you will need to do a little more work for this.
+
+### Deploying Your Pages Site to a Custom Domain
+
+TODO
 
 ### More Information
 

@@ -1,4 +1,4 @@
-This section will cover how to add a new site so our volunteers can input its site code and get redirected to the correct google forms.
+This section will cover how to add a new work site so our volunteers can input its site code and get redirected to the correct google forms.
 
 ## Definitions
 * Site: a row in the "Pre-Filled Form Links" google sheets consisting of a site name, pre-filled url, and a site code

@@ -1,3 +1,9 @@
+This page has:
+* Project Overview
+* Technical Overview
+* Documentation for how to use this
+* How to set this up for another Habitat chapter
+
 ## Project Overview
 Habitat gets many volunteers at events, and they all have to sign in and sign a waiver. We often have over 100 volunteers at an event, and that is a lot of people to process! Streamlining this process frees up a lot of time for a lot of people, so they can focus instead on the actual project.
 

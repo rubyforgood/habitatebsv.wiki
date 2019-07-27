@@ -1,5 +1,6 @@
 ## Overview
-* [[Overview]]
+* [[Home]]
+* [[Technical Overview]]
 
 ## EB/SV Instructions
 

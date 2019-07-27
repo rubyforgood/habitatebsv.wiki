@@ -3,7 +3,7 @@ Habitat gets many volunteers at events, and they all have to sign in and sign a 
 
 At an event, the site supervisor will instruct volunteers to use their phones to sign in and sign the waiver. Volunteers will navigate to [our site](https://rubyforgood.github.io/habitatebsv/) and enter a "site code" that is specific to that site location. After submitting, the volunteer is redirected to a google form where they will input information like their name, email, group name, and "I agree to the waiver" checkbox. After submitting, the volunteer's phone will say "show this to the site coordinator" and save data to a google form and associated google spreadsheet. An admin can then export this spreadsheet as CSV, change the column headers, and then input the data into Raiser's Edge.
 
-![](docs/images/rfghabitat.png)
+![](https://github.com/rubyforgood/habitatebsv/blob/master/docs/images/rfghabitat.png)
 
 There are a few moving parts to be aware of:
 

@@ -17,7 +17,8 @@ As previously explained in the overview, the static site reads from our "Pre-Fil
 
 3. Go down the form and under _Site_ add the site name
 4. Add _Time In_ and _Time Out_ if desired
-5. Check _Opt-In to our newsletter_ under _Newsletter_
+5. Check _Opt-In to our newsletter_ under _Newsletter_. (Note: See the [link caveat](#link-caveat-footnote) below.)
+
 6. If you have pre-filled all your desired values, scroll all the way down and select "Get Link"
 7. When the notification at the bottom displays, click on "Copy Link". The link will now be in your clipboard.
 
@@ -38,4 +39,8 @@ _note: shortcut to paste is `cmd + v` in mac and `ctrl + v` in windows_
 6. Head on over to the volunteer sign up page, enter your site code, and make sure you're redirected to google forms and your information is pre-filled!
 
 
+- - -
 
+<a name="link-caveat-footnote">**Link caveat**</a>: Remember to test the pre-filled form links!
+
+Also, certain kinds of changes to the form can break previously working pre-filled links. For instance, changing the wording of the newsletter field (e.g., changing `Opt-In to our newsletter` to `Subscribe to newsletter`) will break any pre-baked links' ability to automatically opt-in to the newsletter.

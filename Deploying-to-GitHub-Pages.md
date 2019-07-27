@@ -14,7 +14,15 @@
 
 ### Deploying Your Pages Site to a Custom Domain
 
-TODO
+After following the steps above, do the followings steps to deploy to a custom domain:
+
+1. Go to `Settings` on your repo
+2. Under the `Custom Domain` part of the GitHub Pages section, enter the name of the custom domain you plan on using (this MUST be a domain that you own). Click save.
+3. Push a new single-line file named `CNAME`, with the following content:
+    ```
+    <insert-your-custom-domain>
+    ```
+4. You should now be able to view your custom domain and see your GitHub Pages site 🎉 (note that this can take anywhere from 30 minutes to a day)
 
 ### More Information
 

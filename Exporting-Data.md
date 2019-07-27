@@ -1,4 +1,4 @@
-###Exporting Data:
+### Exporting Data
 
 A. Export the formatted data:
 1. In your spreadsheet, click the `Formatted` sheet tab.

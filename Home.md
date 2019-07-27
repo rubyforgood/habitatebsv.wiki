@@ -2,6 +2,7 @@
 How to use our setup for East Bay / Silicon Valley.
 
 * [[Adding a New Site]]
+* [[Updating a Site Code]]
 * [[Exporting Data]]
 * [[Troubleshooting Google Forms and Spreadsheets]]
 * [[Deleting Data]]

@@ -1,0 +1,10 @@
+###Exporting Data:
+
+A. Export the formatted data:
+1. In your spreadsheet, click the `Formatted` sheet tab.
+2. Check that the top row headers are labelled correctly.
+3. `File -> Download as -> Comma-separated values (.csv, current sheet)`
+
+B. Export the form data and format it yourself:
+1. Click the `Form Responses` sheet tab that's linked to Google Forms.
+2. `File -> Download as -> Comma-separated values (.csv, current sheet)`

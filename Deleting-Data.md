@@ -22,3 +22,4 @@
 
    c. Right click and select `Delete Rows` 
     - It is important **not** to select `Clear Rows`. If you do, please see the troubleshooting docs to reestablish the link between Google Forms and Sheets
+[[https://github.com/rubyforgood/habitatebsv/blob/master/docs/images/gs-delete-rows.png|alt=delete rows]]

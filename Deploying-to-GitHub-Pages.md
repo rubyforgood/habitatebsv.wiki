@@ -8,6 +8,7 @@
 4. Scroll down to the section titled `GitHub Pages`
 5. Under the `Source` section, click the button dropdown and select `master branch`
 6. Wait a minute or two and the link to your Pages site should be listed right above the `Source` option 🎉🎉🎉
+    1. It's possible that the build could fail for a number of different reasons. The most common being invalid content being used. Any issues with the build will also appear right above the `Source` option. For more information about debugging failed Pages builds, check out [Troubleshooting GitHub Pages Builds](https://help.github.com/en/articles/troubleshooting-github-pages-builds).
 7. (Optional but suggested): Select the checkbox `Enforce HTTPS` at the bottom of the `Github Pages` section.
 
 ### More Information

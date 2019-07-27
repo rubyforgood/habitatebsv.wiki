@@ -1,5 +1,5 @@
 Create a public Google Sheets to store site data similar to [the eb/sv habitat sheet](https://docs.google.com/spreadsheets/d/1nntWrfeSWDfaRAnRjz2CD6VGFnMeKJBYbDqm6i33lr0/edit#gid=0).
-To add sites, follow [these instructions](https://github.com/rubyforgood/habitatebsv/wiki/Adding-a-New-Work-Site):
+To add sites, follow [these instructions](https://github.com/rubyforgood/habitatebsv/wiki/Adding-a-New-Work-Site)
 
 Find JSON public URL for google sheets. The example one which we are using looks like `https://spreadsheets.google.com/feeds/list/1nntWrfeSWDfaRAnRjz2CD6VGFnMeKJBYbDqm6i33lr0/od6/public/values?alt=json`
 

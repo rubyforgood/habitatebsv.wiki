@@ -4,9 +4,15 @@ The 'healthy state' is for the form to be _linked_ to a particular spreadsheet t
 * The form has been _explicitly_ unlinked in the Google Sheets interface (described below).
 
 ### Link
-**TODO**
 There are two different ways to link a Google Form to a Google Spreadsheet in Google Forms.
-* 
+* Linking to an existing spreadsheet
+* Creating a new spreadsheet
+
+#### Linking to an existing spreadsheet
+**TODO**
+
+#### Creating a new spreadsheet
+**TODO**
 
 ### Unlink
 You can explicitly unlink the Google Form and Spreadsheet through either of the Google Forms or Google Spreadsheet interfaces.
@@ -23,6 +29,3 @@ This is the method described by [Google's support page](https://support.google.c
 #### Via Google Spreadsheets
 1. Click the small dropdown icon on the specific sheet within the spreadsheet that is linked (i.e., the one that has the purple Google Forms icon next to a name like `Form Responses 1`) and select "Unlink form".
 2. Click "OK" in the dialog that pops up.
-
-### Create new
-**TODO**

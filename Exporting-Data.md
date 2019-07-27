@@ -3,7 +3,7 @@
 >[[https://github.com/rubyforgood/habitatebsv/blob/master/docs/images/gs-export-data.png|alt=export data]]
 
 A. Export the formatted data:
-1. In your spreadsheet, click the `Formatted` sheet tab.
+1. In your spreadsheet, click the `Raiser-friendly format` sheet tab.
 2. Check that the top row headers are labelled correctly.
 3. `File -> Download as -> Comma-separated values (.csv, current sheet)`
 

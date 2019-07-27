@@ -1,3 +1,14 @@
-Welcome to the habitatebsv wiki!
+## How to use for EB/SV
+How to use our setup for East Bay / Silicon Valley.
+
+* [[Adding a New Site]]
+* [[Exporting Data]]
+* [[Troubleshooting Google Forms and Spreadsheets]]
+* [[Deleting Data]]
 
 
+## Setting this up for another chapter
+Another chapter interested in using this project? Here are some guides/tips for getting set up.
+
+* [[Reading Sites from Google Sheets]]
+* [[Deploying to Github Pages]]

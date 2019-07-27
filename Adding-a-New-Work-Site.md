@@ -13,7 +13,7 @@ As previously explained in the overview, the static site reads from our "Pre-Fil
 1. Open up the volunteer sign up google forms
 2. Click on "get pre-filled link" from the menu at the top right:
 
-![get pre-filled link button tutorial](https://media.giphy.com/media/d7Z6dnKbZqrIYvZXFV/giphy.gif)
+![get pre-filled link button tutorial](https://github.com/rubyforgood/habitatebsv/blob/master/docs/images/prefill-link-page.gif?raw=true)
 
 3. Go down the form and under _Site_ add the site name
 4. Add _Time In_ and _Time Out_ if desired
@@ -21,7 +21,7 @@ As previously explained in the overview, the static site reads from our "Pre-Fil
 6. If you have pre-filled all your desired values, scroll all the way down and select "Get Link"
 7. When the notification at the bottom displays, click on "Copy Link". The link will now be in your clipboard.
 
-![get pre-filled link tutorial](https://media.giphy.com/media/IgciuY1oHMYfHfe2Cy/giphy.gif)
+![get pre-filled link tutorial](https://github.com/rubyforgood/habitatebsv/blob/master/docs/images/copy-prefill-link.gif?raw=true)
 
 ### Adding a new site row to google sheets
 1. Navigate to the "Pre-Filled Form Link" google sheets
@@ -33,7 +33,7 @@ _note: shortcut to paste is `cmd + v` in mac and `ctrl + v` in windows_
 4. Add a site code to your new row
 5. Once all three cells in your row are added, click out of the cells and make sure the sheets saved:
 
-![add new row tutorial](https://media.giphy.com/media/UWamKn3Iu7JyMuoFt7/giphy.gif)
+![add new row tutorial](https://github.com/rubyforgood/habitatebsv/blob/master/docs/images/add-site-row.gif?raw=true)
 
 6. Head on over to the volunteer sign up page, enter your site code, and make sure you're redirected to google forms and your information is pre-filled!
 

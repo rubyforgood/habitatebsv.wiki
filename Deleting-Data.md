@@ -3,7 +3,7 @@
 
 - Will need edit access to google form and sheet
 
-1. Delete all data in form
+1. Delete all form submission data in the Google Form
 
    a. Open the Google Form and click on the `Responses` tab.
    
@@ -11,12 +11,12 @@
 
    c. Click `Delete All Responses`
 
-2. Delete all data rows in linked spreadsheet
+2. In linked spreadsheet, delete all rows with form submissions.
 
    a. Open the spreadsheet and tab that is linked with the google form.
     - The tab will likely be named `Form Responses`
 
-   b. Highlight all the rows with data
+   b. Highlight all the rows that are populated with response data
 
    c. Right click and select `Delete Rows` 
     - It is important **not** to select `Clear Rows`. If you do, please see the troubleshooting docs to reestablish the link between Google Forms and Sheets

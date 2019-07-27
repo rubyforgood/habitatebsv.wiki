@@ -6,13 +6,15 @@ At an event, the site supervisor will instruct volunteers to use their phones to
 ## Technical Overview
 ![](https://github.com/rubyforgood/habitatebsv/blob/master/docs/images/rfghabitat.png)
 
-There are a few moving parts to be aware of:
+There are a few moving parts to be aware of. 
 
-* Site code google spreadsheet
+In [this code repository](https://github.com/rubyforgood/habitatebsv):
 * Site code website
-* Google Form (and edit page)
-* Google Form output spreadsheet (in [this folder]())
 
+In the [Google Drive folder](https://drive.google.com/drive/folders/16xWHgses5f8cdHQOZX6Mvkzv0PLgAgqc):
+* Site code spreadsheet
+* Google Form
+* Google Form output spreadsheet
 
 To see screenshots of the project, see [this powerpoint (to be linked)]()
 

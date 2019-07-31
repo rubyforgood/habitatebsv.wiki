@@ -9,9 +9,9 @@ You will need edit access to google form and sheet. You will need to delete data
 
    b. Highlight all the rows that are populated with response data
 
-   c. Right click and select `Delete Rows` 
+   c. Right click and select `Delete Rows` (do NOT click `Clear Rows` If you do, please see the troubleshooting docs to reestablish the link between Google Forms and Sheets) 
+
    >[[https://github.com/rubyforgood/habitatebsv/blob/master/docs/images/gs-delete-rows.png|alt=delete rows]]
-   > - It is important **not** to select `Clear Rows`. If you do, please see the troubleshooting docs to reestablish the link between Google Forms and Sheets
 
 
 2. Delete all form submission data in the Google Form

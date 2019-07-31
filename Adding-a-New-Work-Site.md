@@ -15,9 +15,11 @@ As previously explained in the overview, the static site reads from our "Pre-Fil
 
 ![get pre-filled link button tutorial](https://github.com/rubyforgood/habitatebsv/blob/master/docs/images/prefill-link-page.gif?raw=true)
 
-3. Go down the form and under _Site_ add the site name
-4. Add _Time In_ and _Time Out_ if desired
-5. Check _Opt-In to our newsletter_ under _Newsletter_. (Note: See the [link caveat](#link-caveat-footnote) below.)
+3. You may want to fill these fields:
+  - Site name
+  - Time In
+  - Time Out
+  - _Opt-In to our newsletter_ under _Newsletter_. (Note: See the [link caveat](#link-caveat-footnote) below.)
 
 6. If you have pre-filled all your desired values, scroll all the way down and select "Get Link"
 7. When the notification at the bottom displays, click on "Copy Link". The link will now be in your clipboard.

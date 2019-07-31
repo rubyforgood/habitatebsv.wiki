@@ -7,7 +7,7 @@ You will need edit access to google form and sheet. You will need to delete data
    a. Open the Google Form and click on the `Responses` tab.
    
    b. Under that tab, click the 3 dots in the right corner for more options.
-   >[[https://github.com/rubyforgood/habitatebsv/blob/master/docs/images/gf-more-options.png|alt=more options]]
+   >[[https://github.com/rubyforgood/habitatebsv/blob/master/docs/images/gf-more-options-2.png|alt=more options]]
 
    c. Click `Delete All Responses`
    >[[https://github.com/rubyforgood/habitatebsv/blob/master/docs/images/gf-delete-responses.png|alt=delete all responses]]

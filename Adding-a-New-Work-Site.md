@@ -21,8 +21,8 @@ As previously explained in the overview, the static site reads from our "Pre-Fil
   - Time Out
   - _Opt-In to our newsletter_ under _Newsletter_. (Note: See the [link caveat](#link-caveat-footnote) below.)
 
-6. If you have pre-filled all your desired values, scroll all the way down and select "Get Link"
-7. When the notification at the bottom displays, click on "Copy Link". The link will now be in your clipboard.
+4. If you have pre-filled all your desired values, scroll all the way down and select "Get Link"
+5. When the notification at the bottom displays, click on "Copy Link". The link will now be in your clipboard.
 
 ![get pre-filled link tutorial](https://github.com/rubyforgood/habitatebsv/blob/master/docs/images/copy-prefill-link.gif?raw=true)
 
